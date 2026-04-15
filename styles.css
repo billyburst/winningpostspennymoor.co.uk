@@ -914,6 +914,200 @@ p {
 }
 
 /* ============================================
+   HERO GRADIENT VARIANT (casino pages)
+   ============================================ */
+
+.hero.hero-gradient {
+    background: var(--black);
+}
+
+.hero.hero-gradient .hero-content {
+    max-width: 720px;
+}
+
+/* ============================================
+   COMPARISON TABLE
+   ============================================ */
+
+.comparison-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 2.5rem 0;
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--grey-light);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.comparison-table thead {
+    background: var(--black);
+    color: var(--white);
+}
+
+.comparison-table thead th {
+    padding: 1.1rem 1.25rem;
+    text-align: left;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.78rem;
+    color: var(--grey);
+}
+
+.comparison-table thead th:first-child {
+    border-radius: var(--radius-lg) 0 0 0;
+}
+
+.comparison-table thead th:last-child {
+    border-radius: 0 var(--radius-lg) 0 0;
+}
+
+.comparison-table tbody tr {
+    border-bottom: 1px solid var(--grey-light);
+    transition: background var(--transition);
+}
+
+.comparison-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.comparison-table tbody tr:hover {
+    background: var(--grey-bg);
+}
+
+.comparison-table tbody td {
+    padding: 1.1rem 1.25rem;
+    vertical-align: middle;
+}
+
+.casino-rank {
+    font-weight: 800;
+    color: var(--black);
+    font-size: 1rem;
+}
+
+.casino-name {
+    font-weight: 700;
+    color: var(--black);
+}
+
+.casino-name a {
+    color: var(--black);
+    font-weight: 800;
+}
+
+.casino-name a:hover {
+    color: var(--orange);
+}
+
+.casino-bonus {
+    color: var(--grey-dark);
+    font-weight: 600;
+}
+
+.badge-new {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-full);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: var(--blue-light);
+    color: var(--blue);
+    margin-left: 0.5rem;
+    vertical-align: middle;
+}
+
+.btn-sm {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 768px) {
+    .comparison-table thead {
+        display: none;
+    }
+
+    .comparison-table tbody tr {
+        display: block;
+        margin-bottom: 1.25rem;
+        border: 1px solid var(--grey-light);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-md);
+    }
+
+    .comparison-table tbody tr:hover {
+        background: var(--white);
+    }
+
+    .comparison-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.85rem 1rem;
+        border-bottom: 1px solid var(--grey-light);
+        text-align: right;
+    }
+
+    .comparison-table tbody td:last-child {
+        border-bottom: none;
+        justify-content: center;
+    }
+
+    .comparison-table tbody td::before {
+        content: attr(data-label);
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        color: var(--grey);
+        letter-spacing: 0.5px;
+    }
+
+    .comparison-table tbody td:first-child {
+        background: var(--black);
+        color: var(--white);
+    }
+
+    .comparison-table tbody td:first-child::before {
+        color: var(--grey);
+    }
+
+    .casino-rank {
+        color: var(--white);
+    }
+
+    .btn-sm {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* ============================================
+   FOOTER MAP
+   ============================================ */
+
+.footer-map {
+    border-top: 3px solid var(--orange);
+}
+
+.footer-map iframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+    display: block;
+}
+
+/* ============================================
    FOOTER
    ============================================ */
 
